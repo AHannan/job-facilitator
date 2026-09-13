@@ -17,6 +17,8 @@ Numbers and metrics are frozen: `8M+ users`, `~25%`, `~90%`, `~20 seconds`, `70�
 `100+ rules`, etc. never change. You may reorder or rephrase around them, never rewrite them.
 
 ## How to tailor (the workflow)
+0. **Check `COMPANIES.md` first.** If the company already has a row, don't make a second copy —
+   open the existing `roles/<file>` and re-tune it instead of duplicating effort.
 1. Read the job description (JD). Identify: the domain (tax / banking-fintech / healthcare-
    pharma / consumer-scale / AI), the top ~3–5 must-have skills, seniority, and location/visa.
 2. `cp index.html` → `roles/<company>.html` (lowercase, kebab-case company name).
@@ -26,7 +28,9 @@ Numbers and metrics are frozen: `8M+ users`, `~25%`, `~90%`, `~20 seconds`, `70�
    `home.html` (remove the `.empty` placeholder once the first real card exists). Mirror the
    master card's shape: `.role` = the targeted title, `.file` = `roles/<company>.html`, `.desc`
    = one line (company + domain lever pulled), and `.tags` for the top skills / body-class.
-6. Reply with: what you changed (per lever), the domain lever you pulled, and **Gaps to prep**.
+6. **Log it in `COMPANIES.md`.** Add one row to the ledger (date, company, title, file, domain
+   lever, body class, location/visa) so we never process the same company twice.
+7. Reply with: what you changed (per lever), the domain lever you pulled, and **Gaps to prep**.
 
 ## The six levers you may tune per role
 1. **Title** (`.title`) — mirror the JD's title when honest (e.g. "Senior Backend Engineer",

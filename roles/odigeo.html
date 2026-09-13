@@ -164,12 +164,16 @@
   .skill-row .k { font-weight: 700; color: var(--ink); }
 
   /* experience */
-  .job { margin: 0 0 9px; page-break-inside: avoid; }
+  /* Allow a long role to flow across the page break so content packs tightly
+     (avoid would orphan a whole role onto a 3rd page); keep each role's header
+     with its first lines so a title never sits alone at a page bottom. */
+  .job { margin: 0 0 9px; page-break-inside: auto; }
   .job-head {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 12px;
+    page-break-after: avoid;
   }
   .job-head .who { font-weight: 700; }
   .job-head .who .role { font-weight: 700; color: var(--ink); }
@@ -216,6 +220,8 @@
     h2.section { page-break-after: avoid; }
   }
 </style>
+
+<body class="tight">
 
 <div class="toolbar no-print">
   <span class="brand">Abdul Hannan · Master CV</span>
@@ -284,12 +290,12 @@
 
   <section>
     <h2 class="section">Profile</h2>
-    <p class="profile">Java Lead Engineer and Engineering Manager with 10+ years designing and scaling high-throughput, distributed backend platforms in Java and Spring Boot. Currently lead an 8-member cross-functional agile team — owning technical strategy, delivery standards and mentoring, and translating product goals into high-performance technical design and code across fintech, payments and high-scale consumer platforms serving 8M+ users. Deep hands-on experience with Java 17, Kafka, Redis, PostgreSQL, Docker, Kubernetes and Google Cloud, with a strong record of performance tuning, performance engineering, system design and design patterns. Actively use LLMs and AI-assisted (pair-programming) workflows to debug, streamline delivery and boost productivity across production systems and developer tooling. Comfortable presenting to both technical and non-technical stakeholders and driving continuous improvement in an Agile environment.</p>
+    <p class="profile">Java Lead Engineer and Engineering Manager with 10+ years designing and scaling high-throughput, distributed backend platforms in Java and Spring Boot. Currently lead an 8-member cross-functional agile team — owning technical strategy, delivery standards and mentoring, and translating product goals into high-performance technical design and code across fintech, payments and high-scale consumer platforms serving 8M+ users. Deep hands-on experience with Java 17, Kafka, Redis, PostgreSQL, Docker, Kubernetes and Google Cloud, with a strong record of performance tuning, system design and design patterns. Actively use LLMs and AI-assisted workflows to streamline delivery across production systems and developer tooling. Comfortable presenting to both technical and non-technical stakeholders and driving continuous improvement in an Agile environment.</p>
   </section>
 
   <section>
     <h2 class="section">Technical Skills</h2>
-    <p class="skill-row"><span class="k">Leadership &amp; Practices:</span> Leading cross-functional agile teams of 7–10 engineers, technical strategy, goal setting, mentoring &amp; growing engineers, code reviews, production support, Agile/Scrum, Kanban, Jira, JUnit, Mockito, Git, Linux</p>
+    <p class="skill-row"><span class="k">Leadership &amp; Practices:</span> Leading cross-functional agile teams of 7–10 engineers, technical strategy, mentoring, code reviews, production support, Agile/Scrum, Kanban, Jira, JUnit, Mockito, Git, Linux</p>
     <p class="skill-row"><span class="k">Core:</span> Java 17/21, Spring Boot 3, Spring Security, Microservices, REST APIs, gRPC, OO design, design patterns, Hibernate/JPA</p>
     <p class="skill-row"><span class="k">Architecture &amp; Scale:</span> Distributed, concurrent &amp; event-driven systems, system design, performance tuning &amp; performance engineering, data modeling, high-availability &amp; scalable backend design</p>
     <p class="skill-row"><span class="k">Data &amp; Messaging:</span> Kafka, Redis, PostgreSQL, SQL Server, MySQL, Flyway, Liquibase, advanced SQL</p>
@@ -404,3 +410,6 @@
     <p class="li-line"><span class="k">Interests:</span> Chess, AI-assisted product building, travel, science and history</p>
   </section>
 </main>
+
+</body>
+</html>

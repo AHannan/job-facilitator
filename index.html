@@ -164,12 +164,16 @@
   .skill-row .k { font-weight: 700; color: var(--ink); }
 
   /* experience */
-  .job { margin: 0 0 9px; page-break-inside: avoid; }
+  /* Allow a long role to flow across the page break so content packs tightly
+     (avoid would orphan a whole role onto a 3rd page); keep each role's header
+     with its first lines so a title never sits alone at a page bottom. */
+  .job { margin: 0 0 9px; page-break-inside: auto; }
   .job-head {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 12px;
+    page-break-after: avoid;
   }
   .job-head .who { font-weight: 700; }
   .job-head .who .role { font-weight: 700; color: var(--ink); }
@@ -219,6 +223,8 @@
     h2.section { page-break-after: avoid; }
   }
 </style>
+
+<body class="tight">
 
 <div class="toolbar no-print">
   <span class="brand">Abdul Hannan · Master CV</span>
@@ -407,3 +413,6 @@
     <p class="li-line"><span class="k">Interests:</span> Chess, AI-assisted product building, travel, science and history</p>
   </section>
 </main>
+
+</body>
+</html>
