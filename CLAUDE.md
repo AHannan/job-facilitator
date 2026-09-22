@@ -1,3 +1,7 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
 # Operating rules — Job Facilitator
 
 You tailor Abdul Hannan's CV for specific roles. `index.html` is the **master** and the
@@ -7,6 +11,9 @@ You tailor Abdul Hannan's CV for specific roles. `index.html` is the **master** 
 **Never open, read, or search the `DO-NOT-READ/` folder.** It holds PDFs that waste tokens.
 Do not Read, Grep, Glob into, or otherwise access anything inside it — skip it entirely.
 
+`info.txt` is raw personal data (ID numbers, family names, addresses). It is scratch input
+only: never copy any of it into `index.html`, `roles/*.html`, `home.html`, or a commit.
+
 ## The one rule that overrides everything
 **Master is truth. Never invent.** Do not add a skill, tool, employer, client, metric, date,
 title, or claim that is not already present in `index.html`. If the job needs something that
@@ -15,6 +22,57 @@ Abdul can prepare (talking points, a quick project, a course) or decide to updat
 
 Numbers and metrics are frozen: `8M+ users`, `~25%`, `~90%`, `~20 seconds`, `70–80%`,
 `100+ rules`, etc. never change. You may reorder or rephrase around them, never rewrite them.
+
+## Architecture — why the repo looks like this
+
+There is **no build, no test suite, no lint, no package manager, no dependencies.** Every
+page is one self-contained HTML file: inline `<style>`, inline `<script>`, no external CSS
+or JS, no imports between files. "Deploying" is opening the file in a browser.
+
+- `index.html` — master CV. One `<main class="sheet">` = one A4 sheet (`--page: 210mm`,
+  `padding: 14mm 15mm`). The headshot is a **base64 `data:` URI on line ~288** (47 KB, ~70%
+  of the file), which is why a plain `cp` carries the photo into every role copy with no
+  asset path to fix. `assets/` holds only a README explaining this — there is no image file.
+- `roles/<company>.html` — a byte-for-byte copy of the master with ~20 lines edited. Copies
+  are independent: nothing is shared or included, so a master fix does **not** propagate.
+- `home.html` — hand-maintained link hub (a `file://` page cannot list a directory). Cards
+  live in `<div class="grid" id="roles">`.
+- `COMPANIES.md` — the application ledger, checked *before* starting any new role.
+- Layout is driven entirely by CSS classes, so tailoring is text editing, never markup
+  surgery: `.title`, `.tagline`, `.profile`, `.skill-row`, `.job`/`.bullets`, `.relocation`.
+
+Two mechanisms are easy to break and must be left alone:
+
+- **Print geometry.** `@page { size: A4; margin: 0 }` suppresses the browser's auto header
+  (date/URL) and footer (page numbers); the real margin is restored as `.sheet { padding:
+  12mm }` inside `@media print`. Changing either one resurrects the browser chrome in the PDF.
+- **The `roles/` path fixup.** The toolbar's "← All versions" link is rewritten from
+  `home.html` to `../home.html` by a script that checks for `/roles/` in `location.pathname`.
+  It works automatically in every copy — don't hardcode the path per file.
+
+## Commands
+
+```powershell
+Copy-Item index.html roles/<company>.html     # step 2 of the workflow (PowerShell)
+```
+
+```bash
+cp index.html roles/<company>.html            # same, via the Bash tool
+```
+
+Read or diff a CV file **without** pulling the 47 KB base64 line into context:
+
+```bash
+awk 'length($0) < 1000' index.html                                   # readable master
+diff <(awk 'length($0)<1000' index.html) <(awk 'length($0)<1000' roles/<company>.html)
+```
+
+That diff is the review step: it should show only the levers below — `<title>`, `<body
+class>`, `.title`, `.tagline`, `.profile` lead, reordered `.skill-row`s, reordered
+`<li>`/`.tech` items, `.relocation`. Anything else in the diff is a bug.
+
+Verification is manual: open the file in a browser (double-click, or VS Code Live Preview)
+→ **Save as PDF** → confirm it is still **two** A4 pages with background graphics ON.
 
 ## How to tailor (the workflow)
 0. **Check `COMPANIES.md` first.** If the company already has a row, don't make a second copy —
@@ -28,20 +86,23 @@ Numbers and metrics are frozen: `8M+ users`, `~25%`, `~90%`, `~20 seconds`, `70�
    `home.html` (remove the `.empty` placeholder once the first real card exists). Mirror the
    master card's shape: `.role` = the targeted title, `.file` = `roles/<company>.html`, `.desc`
    = one line (company + domain lever pulled), and `.tags` for the top skills / body-class.
-6. **Log it in `COMPANIES.md`.** Add one row to the ledger (date, company, title, file, domain
-   lever, body class, location/visa) so we never process the same company twice.
+6. **Log it in `COMPANIES.md`.** Add one row to the ledger **inside the table** (date, company,
+   title, file, domain lever, body class, location/visa) so we never process the same company
+   twice. Re-tuning an existing company edits its existing row — never appends a second one.
 7. Reply with: what you changed (per lever), the domain lever you pulled, and **Gaps to prep**.
 
 ## The six levers you may tune per role
 1. **Title** (`.title`) — mirror the JD's title when honest (e.g. "Senior Backend Engineer",
    "Java Technical Lead", "Staff Java Engineer"). Stay within what the master supports.
+   Keep the `<title>` tag in sync with it (same wording, `— CV` suffix).
 2. **Tagline** (`.tagline`) — surface the JD's top ~3 skills first; keep it to one line.
 3. **Profile lead sentence** (`.profile`) — open by leading with the strongest match or the
    matching **domain**. Keep the rest of the paragraph; only re-front the opening.
 4. **Skills rows** (`.skill-row`) — reorder rows and reorder items *within* a row so the JD's
    priorities appear first. You may relabel a row header. Do not add tools not in the master.
 5. **Experience** — reorder bullets *within* a role and rephrase them toward the JD's language.
-   Do not reorder the roles themselves (they are chronological). Metrics stay fixed.
+   Do not reorder the roles themselves (they are chronological). Metrics stay fixed. The
+   `.tech` line may be reordered to front the JD's stack; no new tools.
 6. **Relocation line** (`.relocation`) — match the role's city/visa reality (e.g. swap "Porto"
    for the actual city; adjust the visa framing for EU Blue Card vs. local work permit vs. US).
 
@@ -70,12 +131,17 @@ The master fits two pages. If a tuned copy spills onto a third:
 | Tuned copy runs long                                  | add `tight`        |
 
 `no-photo` hides the headshot; `anon` also hides the education years; `tight` collapses the
-earliest role. Combine freely, e.g. `<body class="no-photo anon tight">`.
+earliest role. Combine freely, e.g. `<body class="no-photo anon tight">`. The master itself
+ships as `<body class="tight">`.
 
 ## Output is print-to-PDF
-Never add `html2pdf.js` / `html2canvas` or any image-export path — it makes text unselectable
-and ATS-unreadable. The only export is the browser's **Download PDF** button → Save as PDF
-(A4, background graphics ON). Keep everything as real, selectable HTML text.
+The ATS-safe export is the browser's **Save as PDF** button → A4, background graphics ON.
+Keep everything as real, selectable HTML text.
+
+The master already carries a secondary **"Quick download"** button that lazy-loads
+`html2pdf.js` from a CDN and produces a flat *image* PDF. It is deliberately the non-default,
+clearly-labelled fallback. Leave it exactly as it is: never promote it to the primary path,
+never add another image-export path, and never route the main button through it.
 
 ## Don't
 - Don't edit `roles/*.html` to fix a fact — fix `index.html`, then re-tailor.
