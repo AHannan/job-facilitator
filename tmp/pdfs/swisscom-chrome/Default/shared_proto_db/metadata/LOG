@@ -1,2 +1,3 @@
-2026/10/17-00:27:18.561 12f74 Creating DB D:\code\Personal\job-facilitator\tmp\pdfs\swisscom-chrome\Default\shared_proto_db\metadata since it was missing.
-2026/10/17-00:27:18.923 12f74 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\swisscom-chrome\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/10/17-00:30:34.299 15d40 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\swisscom-chrome\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/10/17-00:30:34.300 15d40 Recovering log #3
+2026/10/17-00:30:34.301 15d40 Reusing old log D:\code\Personal\job-facilitator\tmp\pdfs\swisscom-chrome\Default\shared_proto_db\metadata/000003.log 

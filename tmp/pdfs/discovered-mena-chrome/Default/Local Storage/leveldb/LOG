@@ -1,2 +1,3 @@
-2026/10/17-00:27:10.261 15858 Creating DB D:\code\Personal\job-facilitator\tmp\pdfs\discovered-mena-chrome\Default\Local Storage\leveldb since it was missing.
-2026/10/17-00:27:11.285 15858 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\discovered-mena-chrome\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/17-00:30:27.583 1672c Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\discovered-mena-chrome\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/17-00:30:27.586 1672c Recovering log #3
+2026/10/17-00:30:27.596 1672c Reusing old log D:\code\Personal\job-facilitator\tmp\pdfs\discovered-mena-chrome\Default\Local Storage\leveldb/000003.log 

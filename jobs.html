@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdul Hannan ? Job search</title>
+<style>
+  :root { color-scheme: light; font-family: "Segoe UI", Arial, sans-serif; color: #17324b; background: #f1f4f8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 1280px; margin: auto; padding: 32px 24px 64px; }
+  a { color: #145c9e; }
+  header { background: #17365d; color: white; border-radius: 18px; padding: 30px; }
+  header a { color: #d9edff; }
+  h1 { margin: 12px 0; font-size: 34px; }
+  p { line-height: 1.6; }
+  .muted { color: #52667a; }
+  .stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; margin: 22px 0; }
+  .stat, article, .tools { background: white; border: 1px solid #dce3eb; border-radius: 12px; padding: 20px; }
+  .stat strong { display: block; font-size: 30px; }
+  .tools { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  input, select { font: inherit; border: 1px solid #9dabb9; border-radius: 6px; padding: 10px; }
+  input { min-width: 250px; }
+  .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 20px; }
+  article { border-top: 4px solid #d2a142; }
+  article[data-status="Submitted"] { border-top-color: #2e8b6f; }
+  h2 { margin: 9px 0; font-size: 21px; }
+  h3 { font-size: 16px; margin: 0 0 14px; font-weight: 500; }
+  .badge { display: inline-block; border-radius: 99px; background: #edf2f8; padding: 5px 10px; font-size: 12px; font-weight: 700; }
+  dl { display: grid; grid-template-columns: 85px 1fr; gap: 8px; font-size: 14px; line-height: 1.5; }
+  dt { color: #52667a; } dd { margin: 0; }
+  .links { display: flex; gap: 16px; margin-top: 18px; font-size: 14px; }
+  [hidden] { display: none !important; }
+  footer { margin-top: 30px; }
+  @media(max-width:700px) { .grid { grid-template-columns: 1fr; } .stats { grid-template-columns: repeat(2,1fr); } main { padding: 16px; } h1 { font-size: 28px; } }
+</style>
+<main>
+  <header>
+    <nav><a href="home.html">CV library</a> &nbsp; / &nbsp; <a href="LINKEDIN-SAVED.md">Saved-lead archive</a> &nbsp; / &nbsp; <a href="COMPANIES.md">Application ledger</a></nav>
+    <h1>Your next Java backend role</h1>
+    <p>Senior Java backend and technical leadership. Remote from Pakistan or sponsored relocation. AI SaaS is a bonus.</p>
+    <p>Updated 17 October 2026 ? Interview target: 19?25 October ? Preferred availability: 14:00?17:00 PKT, flexible.</p>
+  </header>
+  <div class="stats">
+    <div class="stat"><strong>6</strong>Verified applications sent</div>
+    <div class="stat"><strong>2</strong>Approved forms awaiting CV upload</div>
+    <div class="stat"><strong>1</strong>New recruiter contacted</div>
+    <div class="stat"><strong>0</strong>Interviews booked</div>
+  </div>
+  <p class="muted">Notice period: two months, negotiable shorter. Follow-up dates are planned actions; messages have not been scheduled automatically.</p>
+  <div class="tools">
+    <label>Search <input id="search" type="search" placeholder="Company, Java, country?"></label>
+    <label>Status <select id="status"><option>All</option><option>Awaiting attachment</option><option>Contacted</option><option>Submitted</option><option>Eligibility check</option><option>Research</option></select></label>
+    <span id="count" role="status"></span>
+  </div>
+  <div class="grid" id="jobs">
+    <article data-status="Awaiting attachment">
+      <span class="badge">Awaiting attachment</span>
+      <h2>Swisscom Rotterdam</h2><h3>Backend Developer</h3>
+      <dl><dt>Location</dt><dd>Rotterdam; visa needed</dd><dt>Salary</dt><dd>EUR65?70k gross/year requested</dd><dt>Next action</dt><dd>Attach approved PDF; submit and verify receipt</dd></dl>
+      <div class="links"><a href="https://rotterdam.swisscom.com/o/backend-developer">Role / source</a><a href="roles/swisscom.html">Tailored CV</a><a href="output/pdf/abdul-hannan-swisscom.pdf">PDF</a></div>
+    </article>
+    <article data-status="Awaiting attachment">
+      <span class="badge">Awaiting attachment</span>
+      <h2>WAES</h2><h3>(Senior) Java Software Engineer</h3>
+      <dl><dt>Location</dt><dd>Netherlands; sponsored relocation</dd><dt>Salary</dt><dd>Ask for senior compensation</dd><dt>Next action</dt><dd>Approved; attach PDF and complete remaining steps</dd></dl>
+      <div class="links"><a href="https://jobs.smartrecruiters.com/WAES/743999929284233--senior-java-software-engineer">Role / source</a><a href="roles/waes.html">Tailored CV</a><a href="output/pdf/abdul-hannan-waes.pdf">PDF</a></div>
+    </article>
+    <article data-status="Contacted">
+      <span class="badge">Contacted</span>
+      <h2>Discovered MENA / Manny Chhina</h2><h3>Senior Java Engineer</h3>
+      <dl><dt>Location</dt><dd>Abu Dhabi; relocation advertised</dd><dt>Salary</dt><dd>Advertised circa AED35k/month</dd><dt>Next action</dt><dd>Invitation with Java-role note sent Oct17. Await acceptance; request JD and application route</dd></dl>
+      <div class="links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7513941125255057408/">Role / source</a><a href="roles/discovered-mena.html">Tailored CV</a><a href="output/pdf/abdul-hannan-discovered-mena.pdf">PDF</a></div>
+    </article>
+    <article data-status="Submitted">
+      <span class="badge">Submitted</span>
+      <h2>Adyen</h2><h3>Java Software Engineer ? Payments</h3>
+      <dl><dt>Location</dt><dd>Amsterdam; visa needed</dd><dt>Salary</dt><dd>Not disclosed</dd><dt>Next action</dt><dd>Submitted Oct17; receipt verified. Review response Oct21</dd></dl>
+      <div class="links"><a href="https://job-boards.greenhouse.io/adyen/jobs/7369512">Role / source</a><a href="roles/adyen.html">Tailored CV</a><a href="output/pdf/abdul-hannan-adyen.pdf">PDF</a></div>
+    </article>
+    <article data-status="Submitted">
+      <span class="badge">Submitted</span>
+      <h2>Picnic</h2><h3>Tech Lead ? Java</h3>
+      <dl><dt>Location</dt><dd>Amsterdam; relocation advertised</dd><dt>Salary</dt><dd>Not disclosed</dd><dt>Next action</dt><dd>Submitted Oct17; receipt verified. Review response Oct21</dd></dl>
+      <div class="links"><a href="https://picnic.app/careers/">Role / source</a><a href="roles/picnic.html">Tailored CV</a><a href="output/pdf/abdul-hannan-picnic.pdf">PDF</a></div>
+    </article>
+    <article data-status="Submitted">
+      <span class="badge">Submitted</span>
+      <h2>Spilberg / Eva Heijblom</h2><h3>Senior Software Engineer ? Java</h3>
+      <dl><dt>Location</dt><dd>Amsterdam; sponsorship advertised</dd><dt>Salary</dt><dd>Advertised EUR70?75k gross/year</dd><dt>Next action</dt><dd>CV emailed Oct17; Gmail Sent verified. Follow up Oct21 if no response</dd></dl>
+      <div class="links"><a href="https://www.linkedin.com/in/eva-heijblom-b530511b5/">Role / source</a><a href="roles/spilberg.html">Tailored CV</a><a href="output/pdf/abdul-hannan-spilberg.pdf">PDF</a></div>
+    </article>
+    <article data-status="Submitted">
+      <span class="badge">Submitted</span>
+      <h2>ImagineArt</h2><h3>Senior Backend Engineer</h3>
+      <dl><dt>Location</dt><dd>Pakistan; confirm remote status</dd><dt>Salary</dt><dd>Not disclosed</dd><dt>Next action</dt><dd>Submitted Oct16; Ashby confirmation verified</dd></dl>
+      <div class="links"><a href="https://www.imagine.art/">Role / source</a><a href="roles/imagineart.html">Tailored CV</a><a href="output/pdf/abdul-hannan-imagineart.pdf">PDF</a></div>
+    </article>
+    <article data-status="Submitted">
+      <span class="badge">Submitted</span>
+      <h2>ElevenLabs</h2><h3>Full-Stack Engineer ? Backend Leaning</h3>
+      <dl><dt>Location</dt><dd>Global remote description; Pakistan selected</dd><dt>Salary</dt><dd>Not disclosed</dd><dt>Next action</dt><dd>Submitted Oct16; Ashby confirmation verified. Python maintenance/support disclosed</dd></dl>
+      <div class="links"><a href="https://elevenlabs.io/careers">Role / source</a><a href="roles/elevenlabs.html">Tailored CV</a><a href="output/pdf/abdul-hannan-elevenlabs.pdf">PDF</a></div>
+    </article>
+    <article data-status="Submitted">
+      <span class="badge">Submitted</span>
+      <h2>Agoda</h2><h3>Staff / Full-Stack AI target</h3>
+      <dl><dt>Location</dt><dd>Bangkok; visa and relocation provided</dd><dt>Salary</dt><dd>Not disclosed</dd><dt>Next action</dt><dd>Submitted Oct16; Greenhouse receipt verified</dd></dl>
+      <div class="links"><a href="https://careers.agoda.com/">Role / source</a><a href="roles/agoda.html">Tailored CV</a><a href="output/pdf/abdul-hannan-agoda.pdf">PDF</a></div>
+    </article>
+    <article data-status="Eligibility check">
+      <span class="badge">Eligibility check</span>
+      <h2>act digital</h2><h3>Senior Backend Java / Azure</h3>
+      <dl><dt>Location</dt><dd>Remote Portugal; overseas eligibility unknown</dd><dt>Salary</dt><dd>Unconfirmed</dd><dt>Next action</dt><dd>Ask Carolina Lira about sponsored relocation or Pakistan contracting</dd></dl>
+      <div class="links"><a href="https://www.linkedin.com/jobs/view/4476295857/">Role / source</a></div>
+    </article>
+    <article data-status="Eligibility check">
+      <span class="badge">Eligibility check</span>
+      <h2>99x / Claudia Pereira</h2><h3>Java Backend Developer</h3>
+      <dl><dt>Location</dt><dd>Remote from Portugal</dd><dt>Salary</dt><dd>Unconfirmed</dd><dt>Next action</dt><dd>Ask claudia.pereira@99x.io about relocation sponsorship; no email sent</dd></dl>
+      <div class="links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7515341336170897409/">Role / source</a></div>
+    </article>
+    <article data-status="Research">
+      <span class="badge">Research</span>
+      <h2>Flow Traders</h2><h3>Trading Tools Software Engineer</h3>
+      <dl><dt>Location</dt><dd>Amsterdam; relocation support</dd><dt>Salary</dt><dd>Unconfirmed</dd><dt>Next action</dt><dd>Secondary stretch: Java accepted; trading algorithms and latency preparation needed</dd></dl>
+      <div class="links"><a href="https://www.flowtraders.com/careers/job-description/8203713">Role / source</a></div>
+    </article>
+    <article data-status="Research">
+      <span class="badge">Research</span>
+      <h2>Wheely</h2><h3>Senior Backend Engineer</h3>
+      <dl><dt>Location</dt><dd>Cyprus; verify live job and relocation</dd><dt>Salary</dt><dd>Unconfirmed</dd><dt>Next action</dt><dd>User-supplied lead still needs current vacancy and Java-stack verification</dd></dl>
+      <div class="links"><a href="https://relocue.com/jobs/wheely-senior-backend-engineer-cyprus/">Role / source</a></div>
+    </article>
+  </div>
+  <footer>
+    <h2>Saved LinkedIn leads, preserved here</h2>
+    <p>14 posts/articles and one saved job were archived before clearing LinkedIn saves. <a href="LINKEDIN-SAVED.md">See every lead, current company checks, eligibility and preparation gaps.</a> Older contacts and unsuitable roles remain in that archive.</p>
+    <p class="muted">A prepared CV is not a submitted application. Only confirmed receipts or verified sent email count as submitted. Older CV versions are in the library; their application status has not been inferred.</p>
+  </footer>
+</main>
+<script>
+  const search = document.querySelector('#search');
+  const status = document.querySelector('#status');
+  const cards = [...document.querySelectorAll('#jobs article')];
+  function filter() {
+    let shown = 0;
+    for (const card of cards) {
+      const match = (status.value === 'All' || card.dataset.status === status.value)
+        && card.textContent.toLowerCase().includes(search.value.toLowerCase().trim());
+      card.hidden = !match;
+      if (match) shown++;
+    }
+    document.querySelector('#count').textContent = `${shown} of ${cards.length} opportunities`;
+  }
+  search.addEventListener('input', filter);
+  status.addEventListener('change', filter);
+  filter();
+</script>
+</html>

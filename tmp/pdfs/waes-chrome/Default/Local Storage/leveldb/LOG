@@ -1,2 +1,3 @@
-2026/10/17-00:27:14.448 17454 Creating DB D:\code\Personal\job-facilitator\tmp\pdfs\waes-chrome\Default\Local Storage\leveldb since it was missing.
-2026/10/17-00:27:15.123 17454 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\waes-chrome\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/17-00:30:30.704 17728 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\waes-chrome\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/17-00:30:30.707 17728 Recovering log #3
+2026/10/17-00:30:30.715 17728 Reusing old log D:\code\Personal\job-facilitator\tmp\pdfs\waes-chrome\Default\Local Storage\leveldb/000003.log 

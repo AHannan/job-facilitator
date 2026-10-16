@@ -1,2 +1,3 @@
-2026/10/17-00:27:10.094 1527c Creating DB D:\code\Personal\job-facilitator\tmp\pdfs\discovered-mena-chrome\Default\shared_proto_db since it was missing.
-2026/10/17-00:27:10.858 1527c Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\discovered-mena-chrome\Default\shared_proto_db/MANIFEST-000001
+2026/10/17-00:30:27.742 15b48 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\discovered-mena-chrome\Default\shared_proto_db/MANIFEST-000001
+2026/10/17-00:30:27.743 15b48 Recovering log #3
+2026/10/17-00:30:27.744 15b48 Reusing old log D:\code\Personal\job-facilitator\tmp\pdfs\discovered-mena-chrome\Default\shared_proto_db/000003.log 
