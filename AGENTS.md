@@ -1,36 +1,43 @@
-# Repository Guidelines
+﻿# Repository Guidelines
 
-## Project Structure & Module Organization
+## Shared Purpose & Sources of Truth
 
-This repository is a static HTML CV tailoring system. `index.html` is the master CV and source of truth; `roles/<company>.html` contains independent application copies. `home.html` is the manually maintained navigation hub, and `COMPANIES.md` tracks applications. `CLAUDE.md` documents the detailed tailoring workflow. Pages keep CSS and JavaScript inline; the headshot is embedded as a base64 data URI. `assets/README.txt` explains the image setup.
+This file coordinates Codex and Claude working in the same repository. Both agents should read `AGENTS.md` and `CLAUDE.md` before editing. Keep shared coordination rules here and detailed CV tailoring instructions in `CLAUDE.md`; avoid duplicating them. If instructions conflict, follow the user's current direction and flag unresolved conflicts before dependent edits.
 
-## Build, Test, and Development Commands
+`index.html` is the factual master CV. `roles/<company>.html` holds independent tailored copies, `home.html` lists them, and `COMPANIES.md` tracks applications. Pages use inline CSS and JavaScript, with an embedded headshot.
 
-There is no build step, package manager, automated test suite, or lint command. Use PowerShell from the repository root:
+## Coordination & Ownership
+
+Before starting, inspect `git status --short` and relevant diffs. Treat existing edits as work in progress; never discard, overwrite, or reformat them incidentally.
+
+For concurrent work, agree on file ownership through the user's conversation or a handoff note below. Only one agent should edit a given file at a time. Coordinate changes to shared files (`index.html`, `home.html`, and `COMPANIES.md`) explicitly. Neither agent can assume it sees the other's conversation or receives messages automatically.
+
+Before resuming a handoff, reread the current files and diffs. Do not repeat completed work or commit another agent's unrelated changes. If edits overlap unexpectedly, preserve them and resolve ownership before continuing.
+
+## CV Workflow & Safety
+
+Check the ledger before creating `roles/<company>.html`; reuse existing company entries. Follow the six tailoring levers in `CLAUDE.md`, preserve facts and metrics, and report unsupported qualifications as **Gaps to prep**. Register new versions in both the hub and ledger. Correct facts in the master first.
+
+Never read or search `DO-NOT-READ/`. Never copy private scratch data from `info.txt` into pages or commits.
+
+## Development & Verification
+
+There is no build, dependency installation, automated test suite, or lint command.
 
 ```powershell
-Start-Process ./home.html                       # Open the CV library
-Copy-Item index.html roles/example-company.html # Create a role copy
-Start-Process ./roles/example-company.html      # Preview the tailored CV
-git diff --stat                                # Review changed files
+Start-Process ./home.html
+Copy-Item index.html roles/example-company.html
+Start-Process ./roles/example-company.html
 ```
 
-Use the browser's primary **Download PDF** action to open print-to-PDF. Select A4 paper and enable background graphics.
+Match existing two-space indentation and lowercase kebab-case filenames. Preserve print CSS, toolbar behavior, and embedded images. Verify navigation, body-class toggles, and exactly two A4 pages through browser print preview with background graphics enabled. Record checks actually performed; identify any remaining verification.
 
-## Coding Style & Naming Conventions
+## Handoff Record
 
-Match the existing two-space indentation in HTML, inline CSS, and JavaScript. Use lowercase, kebab-case role filenames, such as `roles/example-company.html`. Preserve existing CSS classes and page structure. Do not introduce dependencies, shared imports, or a data layer without an explicit request. Preserve print geometry, toolbar behavior, and the automatic `../home.html` link adjustment for role pages.
+Update this section when transferring unfinished work; clear stale entries after completion.
 
-## Testing Guidelines
-
-Verification is manual; no coverage threshold or test naming convention exists. Preview each changed page, verify library links and body-class behavior (`no-photo`, `anon`, `tight`), and confirm print preview produces exactly two A4 pages with selectable text. Review the diff for unintended changes to facts, metrics, layout, or the embedded image.
-
-## Tailoring & Data Safety
-
-Check `COMPANIES.md` before creating a role; update an existing application instead of duplicating it. Tailor only supported wording, ordering, and relocation details. Never invent claims or change metrics; report missing qualifications as **Gaps to prep**. Register new copies in both `home.html` and the ledger. Correct facts in the master before re-tailoring copies.
-
-Never open, search, or read `DO-NOT-READ/`. Treat `info.txt` as private scratch data; never copy its contents into pages or commits.
-
-## Commit & Pull Request Guidelines
-
-History uses short, informal subjects such as `update` and `CV`; no enforced convention is evident. Prefer concise, descriptive imperative subjects such as `Add Primion tailored CV`. PR descriptions should identify affected pages, summarize tailoring changes and gaps, and record browser/print checks. Include screenshots for visual changes and link relevant issues when available.
+- **Owner / task:** None active.
+- **Files owned:** None.
+- **Completed / decisions:** No pending handoff.
+- **Verification:** Not applicable.
+- **Next steps / blockers:** None.
