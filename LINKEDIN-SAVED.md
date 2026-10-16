@@ -6,6 +6,18 @@ LinkedIn cleanup completed: all **11 saved posts/articles** archived and unsaved
 
 ## Best next applications
 
+### New saves: second batch, 17 October 2026
+
+Three new saved posts reviewed, archived and unsaved. Saved Jobs remains0. Cumulative archive:14 posts/articles and1 saved job. No new applications or messages sent in this batch. [Originals](applications/linkedin-saved-posts-2026-10-17-batch-2.json).
+
+| Lead | Current evidence | Fit and decision | Next action |
+|---|---|---|---|
+| **Highest new priority: [Manny Chhina — Senior Java Engineer, Abu Dhabi](https://www.linkedin.com/feed/update/urn:li:activity:7513941125255057408/)** | One-week-old post still visible on [current recruiter profile](https://www.linkedin.com/in/chhinamanny/), which lists Discovered MENA. Undisclosed client; greenfield systems, architecture ownership, DDD/domain modelling and reactive/event-driven systems. Advertises circa AED35,000/month, described as tax-free, plus relocation and benefits. | Strong match to Java, Kafka/event-driven systems, distributed architecture and technical leadership. DDD and reactive framework depth are **Gaps to prep**, not established CV claims. Salary is the recruiter's advertisement, not an offer. | Contact Manny about exact JD, client, visa sponsorship, relocation scope, notice flexibility and interview. Lead outranks the older speculative contacts. Not contacted or applied yet. |
+| **[Cláudia Pereira — 99x Java backend](https://www.linkedin.com/feed/update/urn:li:activity:7515341336170897409/)** | Fresh post, four days old, same Java/Spring Boot or Quarkus backend brief as earlier99x lead. Databases/transactions, testing, code reviews, performance and production troubleshooting. Contact claudia.pereira@99x.io. | Strong Java/Spring fit. Explicitly remote **from Portugal**. Treat as updated evidence for existing99x lead, not duplicate application. Quarkus is not in master. | Ask whether overseas candidates can relocate with sponsorship; do not claim Pakistan-remote eligibility. No email sent. |
+| **[Jordan V. — OnePay Credit Card backend](https://www.linkedin.com/feed/update/urn:li:activity:7512887828402462720/)** | [Official live Ashby role](https://jobs.ashbyhq.com/oneapp/45395ba3-6845-4707-ab55-4e0a4e4baffb): Software Engineer, Credit Card; United States Remote; USD140–190k plus equity. | Banking/regulatory APIs and distributed systems align; Java is an accepted background. Actual server stack is Node/TypeScript/NestJS on AWS/Kubernetes. US-remote is not worldwide remote; Pakistan eligibility/US relocation not advertised. | Low priority for Java-first/Pakistan search. Only pursue if recruiter confirms an eligible geography and you want a Node backend transition. Not applied. |
+
+Cleanup proof: `output/applications/linkedin-saved-posts-batch-2-cleared.jpg`. New source posts remain available through archive links.
+
 | Priority | Employer / role | Evidence and fit | Eligibility / next action | Status |
 |---|---|---|---|---|
 | 1 | [WAES — Java Software Engineer](https://wearewaes.com/careers/java-software-engineer) | Live official role; Java, Spring, microservices, REST, SQL, cloud. Very close technical fit. Found through Andrew's relocation resource post. | Netherlands; sponsored relocation and first month of rent advertised. Dutch is an advantage, not mandatory. Ask for senior-level placement and compensation. | Ready to tailor/apply; not submitted |
