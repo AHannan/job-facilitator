@@ -36,8 +36,8 @@ Match existing two-space indentation and lowercase kebab-case filenames. Preserv
 
 Update this section when transferring unfinished work; clear stale entries after completion.
 
-- **Owner / task:** None active.
-- **Files owned:** None.
-- **Completed / decisions:** No pending handoff.
-- **Verification:** Not applicable.
-- **Next steps / blockers:** None.
+- **Owner / task:** Codex — AI SaaS application batch, interview target 19–25 October 2026; awaiting user response.
+- **Files owned:** `roles/imagineart.html`, `roles/elevenlabs.html`, `roles/agoda.html`, `home.html`, `COMPANIES.md`, `applications/2026-10-16-ai-saas.md`, `output/pdf/`, `output/applications/`.
+- **Completed / decisions:** Three truthful AI-focused tailored CVs registered and exported. ImagineArt, ElevenLabs and Agoda forms partially completed with public professional facts. No CV upload, contact-email entry or submission. Full application drafts, gaps and exclusions in `applications/2026-10-16-ai-saas.md`. Current salary withheld. Master and prior role copies unchanged.
+- **Verification:** Each PDF has exactly two A4 pages and selectable text; all six final page renders visually reviewed. CSS/scripts/images, employment headers, skill content and bullet facts match master. `git diff --check` passed. Native print preview/navigation/body-class interactions still unverified.
+- **Next steps / blockers:** User asked to authorize CV/contact-data uploads and submission to specific employers, and provide GitHub, notice period, availability, prior applications, Python depth and Agoda declarations. Browser tabs 2 (ElevenLabs), 7 (ImagineArt), 8 (Agoda), browser 2/IAB, marked handoff; reread live state before acting. Recheck files/diffs before resume; submit only authorized, factually complete forms, record actual confirmations. Reports/research notes predate this batch and remain uncommitted.
