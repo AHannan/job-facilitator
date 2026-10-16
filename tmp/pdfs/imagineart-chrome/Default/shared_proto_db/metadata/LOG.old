@@ -1,2 +1,3 @@
-2026/10/16-20:12:55.263 1784c Creating DB D:\code\Personal\job-facilitator\tmp\pdfs\imagineart-chrome\Default\shared_proto_db\metadata since it was missing.
-2026/10/16-20:12:55.815 1784c Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\imagineart-chrome\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/10/16-20:15:53.287 fda8 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\imagineart-chrome\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/10/16-20:15:53.290 fda8 Recovering log #3
+2026/10/16-20:15:53.291 fda8 Reusing old log D:\code\Personal\job-facilitator\tmp\pdfs\imagineart-chrome\Default\shared_proto_db\metadata/000003.log 

@@ -1,0 +1,170 @@
+Captured 2026-10-17 before unsaving. Source: https://www.linkedin.com/jobs/view/4476295857/
+
+- main:
+  - region "Primary content":
+    - link "Company, act digital.":
+      - /url: https://www.linkedin.com/company/act-digital/life/
+      - generic "Company, act digital.":
+        - figure:
+          - img "Company logo for, act digital."
+        - paragraph:
+          - link "act digital":
+            - /url: https://www.linkedin.com/company/act-digital/life/
+    - button "More options":
+    - paragraph: Senior Backend Java/Azure
+    - paragraph: Portugal · 1 week ago · Over 100 applicants
+    - paragraph: Actively reviewing applicants
+    - link "Remote":
+      - /url: https://www.linkedin.com/jobs/view/4476295857/
+      - generic: Remote
+    - link "Full-time":
+      - /url: https://www.linkedin.com/jobs/view/4476295857/
+      - generic: Full-time
+    - button "Easy Apply to this job":
+      - generic: Easy Apply
+    - button "Unsave the job":
+      - generic: Saved
+    - heading "Use AI to assess how you fit" [level=2]
+    - paragraph:
+      - text: Get AI-powered advice on this job and more exclusive features with Premium.
+      - link "Reactivate Premium":
+        - /url: https://www.linkedin.com/premium/products/?upsellOrderOrigin=Tracking%3Av1%3Apremium_job_details_how_you_fit_upsell%3AJob+Seeker%3AIn-Product&utype=coach_job&referenceId=WyDdgoWJSmO5UpHkZhmh1w%3D%3D&isSS=false&upsellSlotId=JOB_DETAILS_HOW_YOU_FIT
+    - list:
+      - link "Show match details":
+        - /url: /preload/guideOverlay/?interop=guideOverlay&query=Show+match+details&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAA_NCzEBwBe5eZrSrod-OKjMk7QdxBOlf8k&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A1e3b6d44c29a23c1768b257884d2aa3adb1ef2a0a6f329d8dd32dcbd26a375f2%7Eurn%3Ali%3AguideJobs%3AACoAAA_NCzEBwBe5eZrSrod-OKjMk7QdxBOlf8k&contextUrns=urn%3Ali%3Aguide%3A1e3b6d44c29a23c1768b257884d2aa3adb1ef2a0a6f329d8dd32dcbd26a375f2&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=teyZE4eSQBmri9ioJXu9lA%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_FIT_EXPLANATION%2CjobPostingId%7E%3A4476295857%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4476295857
+        - paragraph: Show match details
+      - link "Tailor my resume":
+        - /url: /preload/guideOverlay/?interop=guideOverlay&query=Tailor+my+resume&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAA_NCzEBwBe5eZrSrod-OKjMk7QdxBOlf8k&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A1e3b6d44c29a23c1768b257884d2aa3adb1ef2a0a6f329d8dd32dcbd26a375f2%7Eurn%3Ali%3AguideJobs%3AACoAAA_NCzEBwBe5eZrSrod-OKjMk7QdxBOlf8k&contextUrns=urn%3Ali%3Aguide%3A1e3b6d44c29a23c1768b257884d2aa3adb1ef2a0a6f329d8dd32dcbd26a375f2&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=HTJ8DDVBQDWmO8t64IJtOA%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_RESUME_ASSISTANCE%2CjobPostingId%7E%3A4476295857%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4476295857
+        - paragraph: Tailor my resume
+      - link "Help me stand out":
+        - /url: /preload/guideOverlay/?interop=guideOverlay&query=Help+me+stand+out&originalThreadMailbox=urn%3Ali%3AguideJobs%3AACoAAA_NCzEBwBe5eZrSrod-OKjMk7QdxBOlf8k&conversationUrn=urn%3Ali%3Afsu_guideConversationV2%3Aurn%3Ali%3Aguide%3A1e3b6d44c29a23c1768b257884d2aa3adb1ef2a0a6f329d8dd32dcbd26a375f2%7Eurn%3Ali%3AguideJobs%3AACoAAA_NCzEBwBe5eZrSrod-OKjMk7QdxBOlf8k&contextUrns=urn%3Ali%3Aguide%3A1e3b6d44c29a23c1768b257884d2aa3adb1ef2a0a6f329d8dd32dcbd26a375f2&intent=GuideIntent_JOB_SEEKING_AGENT&originalIntent=GuideIntent_JOB_SEEKING_AGENT&trackingId=cmZzqpkKSQi1XwmvayUmAw%3D%3D&customContext=subIntent%7E%3AJobSeekerAgentIntent_JOB_RECOMMENDED_ACTIONS%2CjobPostingId%7E%3A4476295857%2ChasHistory%7E%3Afalse&isZeroState=true&pageContextJobPostingUrns=urn%3Ali%3Afsd_jobPosting%3A4476295857
+        - paragraph: Help me stand out
+    - heading "People you can reach out to" [level=2]
+    - paragraph: Meet the hiring team
+    - link "Carolina Lira Verified • 2nd IT Talent Recruiter Job poster":
+      - /url: https://www.linkedin.com/in/carolinanlira/
+      - figure
+      - paragraph:
+        - text: Carolina Lira
+        - img "Verified":
+      - paragraph: • 2nd
+      - paragraph: IT Talent Recruiter
+      - paragraph: Job poster
+    - link "Message":
+      - /url: /messaging/compose/?profileUrn=urn%3Ali%3Afsd_profile%3AACoAABof3uUB-YPbQLP9DmVnFeQLmghLfAuNVTY&recipient=ACoAABof3uUB-YPbQLP9DmVnFeQLmghLfAuNVTY&screenContext=JOB_DETAILS_HIRING_TEAM&jobPostingUrn=urn%3Ali%3Afsd_jobPosting%3A4476295857&contextEntityUrn=urn%3Ali%3Afsd_jobPosting%3A4476295857&interop=msgOverlay
+      - generic: Message
+    - heading "About the job" [level=2]
+    - paragraph:
+      - paragraph:
+        - strong: Requirements
+      - list:
+        - text: 7+ years of professional experience with
+        - strong: Java
+        - text: ", with strong knowledge of modern Java versions, particularly"
+        - strong: Java 17 and 21
+        - text: .
+        - text: Strong experience with
+        - strong: Spring Boot
+        - text: and familiarity with related Spring technologies such as Spring Cloud and Spring Data.
+        - text: Solid knowledge of
+        - strong: Microservices, Web Services, SOA and API design
+        - text: .
+        - text: Experience with
+        - strong: REST APIs
+        - text: and
+        - strong: GraphQL Federation
+        - text: .
+        - text: Professional experience with
+        - strong: Azure Cloud
+        - text: .
+        - text: Hands-on experience with
+        - strong: Kafka
+        - text: and event-driven architectures.
+        - text: Experience with
+        - strong: Kubernetes, Docker and Terraform
+        - text: .
+        - text: Experience with
+        - strong: GitHub Actions
+        - text: and CI/CD practices.
+        - text: Experience with observability and monitoring tools such as
+        - strong: OpenTelemetry, Dynatrace or equivalent
+        - text: .
+        - text: Experience with
+        - strong: Gradle
+        - text: and modern software build practices.
+        - text: Strong knowledge of
+        - strong: unit testing, integration testing and TDD
+        - text: .
+        - text: Experience with databases such as
+        - strong: MongoDB and MySQL
+        - text: .
+        - text: Experience with
+        - strong: JIRA, Confluence, Jenkins, Nexus or equivalent ALM/DevOps tools
+        - text: .
+        - text: Strong understanding of
+        - strong: software architecture and design patterns
+        - text: ", with the ability to build scalable and maintainable solutions."
+        - text: Experience working with
+        - strong: Agile methodologies
+        - text: ", including Scrum/Kanban, User Stories, BDD/TDD, DevOps, Continuous Integration/Continuous Delivery and Pair Programming."
+        - listitem: Strong understanding of software development lifecycle, from development through deployment, monitoring and maintenance.
+        - text: Fluency in
+        - strong: English
+        - text: .
+        - strong: Kotlin
+        - text: experience is considered a plus for some projects.
+        - text: Experience with
+        - strong: e-commerce/retail
+        - text: and/or
+        - strong: Product Information Management / Master Data Management
+        - text: platforms such as Stibo STEP is considered a plus.
+      - paragraph
+      - paragraph:
+        - strong: Responsibilities
+      - list:
+        - text: Design, develop and deliver
+        - strong: scalable Java backend solutions
+        - text: using modern engineering practices.
+        - text: Participate across the full software delivery lifecycle, from
+        - strong: solution design and development to deployment, monitoring and maintenance
+        - text: .
+        - listitem: Take ownership of code quality and technical solutions throughout their lifecycle.
+        - text: Design and implement
+        - strong: microservices, APIs and distributed systems
+        - text: .
+        - text: Develop and maintain integrations using
+        - strong: REST, GraphQL Federation and Kafka
+        - text: .
+        - text: Work with
+        - strong: Azure Cloud, Kubernetes, Docker and Terraform
+        - text: to build and operate cloud-native solutions.
+        - text: Diagnose and resolve
+        - strong: production issues
+        - text: ", identifying root causes and implementing sustainable solutions."
+        - text: Contribute to
+        - strong: architecture and technical decision-making
+        - text: ", ensuring solutions are scalable, maintainable and aligned with business needs."
+        - listitem: Challenge and refine business requirements when necessary to ensure the best technical and business outcomes.
+        - text: Implement automated testing, including
+        - strong: unit, integration and TDD practices
+        - text: .
+        - text: Contribute to
+        - strong: CI/CD pipelines, DevOps practices and continuous delivery
+        - text: .
+        - text: Implement and improve
+        - strong: monitoring, observability and application performance
+        - text: .
+        - listitem: Mentor and support other developers, sharing technical knowledge, experience and best practices.
+        - text: Drive the adoption of
+        - strong: new technologies and engineering practices
+        - text: where they provide measurable business value.
+        - text: Contribute to the evolution of the team's
+        - strong: technical roadmap and architecture
+        - text: .
+        - text: Participate in
+        - strong: technical interviews
+        - text: and support the assessment of engineering candidates.
+        - text: Work collaboratively within an
+        - strong: Agile, self-organised and cross-functional team
+        - text: .
+      - paragraph

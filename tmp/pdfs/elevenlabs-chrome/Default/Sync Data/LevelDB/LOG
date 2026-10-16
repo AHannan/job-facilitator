@@ -1,2 +1,3 @@
-2026/10/16-20:12:59.345 17dec Creating DB D:\code\Personal\job-facilitator\tmp\pdfs\elevenlabs-chrome\Default\Sync Data\LevelDB since it was missing.
-2026/10/16-20:12:59.639 17dec Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\elevenlabs-chrome\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/10/16-23:40:53.204 16604 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\elevenlabs-chrome\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/10/16-23:40:53.206 16604 Recovering log #3
+2026/10/16-23:40:53.207 16604 Reusing old log D:\code\Personal\job-facilitator\tmp\pdfs\elevenlabs-chrome\Default\Sync Data\LevelDB/000003.log 

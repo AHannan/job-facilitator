@@ -1,0 +1,32 @@
+{
+  "checked": "2026-10-17",
+  "Ashley": {
+    "profile": "https://www.linkedin.com/in/ashley-rodriguez-061741216/",
+    "finding": "Jan28 update: no longer at HeartCentrix; currently Master Esthetician. No current tech recruiting route through her."
+  },
+  "Vincent": {
+    "profile": "https://www.linkedin.com/in/lijesh-vd/",
+    "finding": "Celestic AI shown; current focus data centers/critical infrastructure. No active Java vacancy established in visible recent posts."
+  },
+  "Zeyad": {
+    "profile": "https://www.linkedin.com/in/zeyad-altarawneh-95981118/",
+    "finding": "Still CMCT. Oct1 government consulting hiring: strategy, service management, data/AI governance; professional Arabic/English. Not Java backend."
+  },
+  "Diksha": {
+    "profile": "https://www.linkedin.com/in/diksha-thakur-931380166/",
+    "finding": "Firebrace still in headline; Activity says no recent posts. No current Java role established."
+  },
+  "Sadikshya": {
+    "profile": "https://www.linkedin.com/in/sadikshya-khatri-260894284/",
+    "finding": "Visible latest hiring Feb22 PAM connector; Dec31 SQL/Tableau; older QA/.NET. No newer Java vacancy established."
+  },
+  "Mayar": {
+    "profile": "https://www.linkedin.com/in/mayar-el-sawy-130ba018b/",
+    "finding": "Senior talent acquisition/freelance headline. Recent activity shown is comments, not new hiring. Minds website still has Spring Boot/Angular opening."
+  },
+  "Mafalda": {
+    "profile": "https://www.linkedin.com/in/mafaldasfigueiredo/",
+    "finding": "Still99x. Oct8 SRE, Sep22 Security, shared Sep17 Java backend role. Java is remote from Portugal.",
+    "replacement": "https://www.linkedin.com/feed/update/urn:li:activity:7506297153754005504/"
+  }
+}
