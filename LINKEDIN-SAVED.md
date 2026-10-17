@@ -20,8 +20,8 @@ Cleanup proof: `output/applications/linkedin-saved-posts-batch-2-cleared.jpg`. N
 
 | Priority | Employer / role | Evidence and fit | Eligibility / next action | Status |
 |---|---|---|---|---|
-| 1 | [WAES — Java Software Engineer](https://wearewaes.com/careers/java-software-engineer) | Live official role; Java, Spring, microservices, REST, SQL, cloud. Very close technical fit. Found through Andrew's relocation resource post. | Netherlands; sponsored relocation and first month of rent advertised. Dutch is an advantage, not mandatory. Ask for senior-level placement and compensation. | English-language senior SmartRecruiters 743999929284233 verified; approved form filled, awaiting CV attachment; not submitted |
-| 2 | [Swisscom Rotterdam — Backend Developer](https://rotterdam.swisscom.com/o/backend-developer) | Live official role; AWS/Kubernetes, CI/CD, backend; Java/Spring nice to have. Security/SASE domain. | Full family relocation support advertised; EUR60–70k gross including holiday allowance. Confirm visa sponsorship and whether compensation meets your relocation goals. NoSQL experience is a gap to clarify. | Approved form filled; EUR65?70k expected; awaiting CV attachment; not submitted |
+| 1 | [WAES — Java Software Engineer](https://wearewaes.com/careers/java-software-engineer) | Live official role; Java, Spring, microservices, REST, SQL, cloud. Very close technical fit. Found through Andrew's relocation resource post. | Netherlands; sponsored relocation and first month of rent advertised. Dutch is an advantage, not mandatory. Ask for senior-level placement and compensation. | English-language senior SmartRecruiters 743999929284233 verified; submitted Oct17 via SmartRecruiters manual form with CV text; receipt verified, no PDF attached |
+| 2 | [Swisscom Rotterdam — Backend Developer](https://rotterdam.swisscom.com/o/backend-developer) | Live official role; AWS/Kubernetes, CI/CD, backend; Java/Spring nice to have. Security/SASE domain. | Full family relocation support advertised; EUR60–70k gross including holiday allowance. Confirm visa sponsorship and whether compensation meets your relocation goals. NoSQL experience is a gap to clarify. | Submitted Oct17 by user; user confirmation recorded; EUR65-70k expected |
 | 3 | [act digital — Senior Backend Java/Azure](https://www.linkedin.com/jobs/view/4476295857/) | Original saved job still live: posted one week ago, actively reviewing, Easy Apply. Java17/21, Spring Boot, Azure, Kafka, Docker/Kubernetes, GitHub Actions match. Recruiter: [Carolina Lira](https://www.linkedin.com/in/carolinanlira/). | Remote **Portugal**, not confirmed worldwide. Ask about Pakistan contracting or sponsored relocation first. Gaps to prep: GraphQL Federation, Terraform, OpenTelemetry/Dynatrace, MongoDB, Gradle, Spring Cloud, BDD/TDD depth. | Eligibility check first; not submitted |
 | 4 | [99x — Java Developer, newer post shared by Mafalda](https://www.linkedin.com/feed/update/urn:li:activity:7506297153754005504/) | Sep17 post by Claudia Pereira, visible in Mafalda's current activity: Java backend with Spring Boot or Quarkus, transactions, testing, performance. | Explicitly remote **from Portugal**. Ask about relocation/sponsorship before applying. Contacts: claudia.pereira@99x.io; mafalda.figueiredo@99x.io; official talent.europe@99x.io. | Current recruiter lead; vacancy/visa confirmation needed |
 | 5 | [Flow Traders — Trading Tools Software Engineer](https://www.flowtraders.com/careers/job-description/8203713) | Live official role accepts Java/C++/Rust; distributed systems, Kafka/gRPC and AI-assisted development align. | Amsterdam; company says it hires internationally and supports relocation. Language-flexible trading role, not specifically Spring backend. Algorithms/low-latency domain prep required; Python only nice to have. | Secondary stretch; not submitted |
@@ -53,7 +53,7 @@ Original text and captured profile/permanent links: [archive](applications/linke
 | Picnic | Java Tech Lead application submitted Oct17 | Already applied |
 | Adyen | Java Payments application submitted Oct17 | Already applied |
 | WAES | Live Java role and sponsored relocation | Highest new priority |
-| Swisscom Rotterdam | Live Backend Developer and family relocation | Priority2 |
+| Swisscom Rotterdam | Backend Developer; submitted Oct17 by user | Follow up; do not resubmit |
 | Flow Traders | Live Trading Tools Software Engineer accepts Java | Stretch option |
 | Catawiki | [Backend Engineer](https://job-boards.greenhouse.io/catawiki/jobs/8215852) says local Lisbon only, no sponsorship/relocation; deadline Oct16, already passed. [Engineering](https://catawiki.careers/engineering) primarily Ruby/Rails. | Skip this role |
 | GreenFlux | [Careers](https://www.greenflux.com/careers/net-backend-developer-senior/) has relocation support, but indexed backend path is .NET; no Java vacancy verified. | Watchlist; no confirmed Java target |
@@ -69,3 +69,13 @@ Original text and captured profile/permanent links: [archive](applications/linke
 - Recheck vacancy/eligibility immediately before submitting. Never interpret “remote Portugal/EU/US” as Pakistan-eligible.
 - Keep archived originals locally. Removing a LinkedIn save did not delete the source post/job; archive links allow re-saving.
 - Cleanup proof: `output/applications/linkedin-saved-posts-cleared.jpg` and `output/applications/linkedin-saved-jobs-cleared.jpg`.
+
+
+## Application follow-through, 17 October 2026
+
+- WAES senior Java application submitted; SmartRecruiters receipt confirmed. CV supplied as text through manual form, no PDF attached.
+- act digital: LinkedIn inquiry sent to Carolina Lira about sponsorship / Pakistan contracting. No full application yet.
+- 99x: LinkedIn inquiry sent to Claudia Pereira about sponsorship / Pakistan contracting. No full application yet.
+- Flow Traders: original requisition8203713 now redirects to current openings; Trading Tools role absent. No equivalent Java role verified.
+- Wheely: current official requisition8016792003 is Go-focused despite language-flexible interviews. User requested Java-only focus, so skipped.
+- Swisscom submitted Oct17 by user; explicit user confirmation recorded. No independent receipt inspection.

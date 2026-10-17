@@ -1,0 +1,69 @@
+Abdul Hannan
+Java Software Engineer
+Java · Spring Boot · Microservices · REST APIs · SQL · Cloud
+Karachi, Pakistan+92 343 2324 575ahannanhere@gmail.com
+linkedin.com/in/abdul-hannan-java-engineer
+hancraft.tech
+Relocation: Based in Karachi, Pakistan; open to the Netherlands relocation with employer visa sponsorship.
+AH
+Profile
+Senior Java Backend Engineer and Technical Lead with 10+ years building Java and Spring Boot microservices and scalable backend platforms. Currently lead an 8-member cross-functional agile team — owning technical strategy, delivery standards and mentoring, and translating product goals into high-performance technical design and code. Deep hands-on experience with Java 17, Kafka, Redis, PostgreSQL, Docker and Kubernetes across fintech and high-scale consumer platforms serving 8M+ users. Strong record of performance tuning, system design and design patterns, plus active integration of LLMs and AI-assisted workflows into production systems and developer tooling. Comfortable presenting to both technical and non-technical stakeholders and driving continuous improvement in an Agile environment.
+Technical Skills
+Core: Java 17/21, Spring Boot 3, Spring Security, Microservices, REST APIs, gRPC, OO design, design patterns, Hibernate/JPA
+Architecture & Scale: Distributed, concurrent & event-driven systems, system design, performance tuning & performance engineering, data modeling, high-availability & scalable backend design
+Data & Messaging: Kafka, Redis, PostgreSQL, SQL Server, MySQL, Flyway, Liquibase, advanced SQL
+Cloud & DevOps: Docker, Kubernetes, AWS, Azure, Google Cloud, Rancher, Jenkins, GitHub Actions, GitLab CI
+AI & LLMs: LLM integrations (OpenAI, Gemini, Claude), AI-assisted development & agentic workflows, Spec Kit, Python maintenance and support, UiPath Studio, RPA
+Leadership & Practices: Leading agile teams of 7–10 engineers, technical strategy, mentoring, code reviews, production support, Agile/Scrum, Kanban, Jira, JUnit, Mockito, Git, Linux
+Frontend: Angular, React, Next.js, TypeScript, JavaScript
+Professional Experience
+Taazaa Inc — Module Lead / Technical Lead (Java) Remote, Pakistan / US client
+07/2024 – Present
+Civi Tax — AI-powered multi-tenant tax platform for high-volume tax filings across 50+ US localities.
+Lead an 8-member cross-functional agile team, owning technical strategy, delivery standards and mentoring while shipping 2–3 releases per month across 100+ individual and business tax form types.
+Designed secure, scalable backend microservices in Java 17 / Spring Boot 3 using event-driven patterns, PostgreSQL, Keycloak, Kubernetes and Azure.
+Built a configurable tax rule engine covering 100+ locality-specific rules, cutting new-city rollout from weeks to days.
+Integrated LLM/AI and RPA processing pipelines, reducing per-filing processing time from ~5 minutes to ~20 seconds and manual data entry by 70–80%.
+Tech: Java 17, Spring Boot 3, Microservices, PostgreSQL, Kubernetes, Azure, Keycloak, GitHub Actions, Python, Gemini AI, UiPath Studio, RPA, Next.js
+INK Solutions — Senior Java Developer Poland / onsite Saudi Arabia
+10/2022 – 07/2024
+STC Bank — Merchant Portal supporting 8M+ users and 10k+ merchants.
+Designed and maintained Java 17 / Spring Boot 3 microservices for merchant onboarding, KYC workflows and digital banking services at high scale.
+Developed 50+ REST and gRPC endpoints and tuned performance, improving response times by ~25% through Redis caching.
+Built Kafka-based event-driven flows and set up Docker, Kubernetes and Jenkins CI/CD, reducing deployment time from hours to minutes.
+Tech: Java 17, Spring Boot 3, Microservices, Kafka, Redis, PostgreSQL, gRPC, Docker, Kubernetes, Jenkins, Flyway, Angular, JUnit, Mockito
+Sellify AI — AI-powered sales optimisation platform for campaigns and multi-channel automation.
+Built microservices for targeted customer campaigns with GPT-4-powered personalisation in a Kanban-based team.
+Implemented Twilio, SendGrid and Shopify integrations for automated multi-channel messaging and engagement workflows.
+Managed DevOps with GitHub Actions, AWS EC2, RDS Aurora PostgreSQL and S3; applied Spring Security across microservices.
+Tech: Java 17, Spring Boot, Microservices, AWS, PostgreSQL, Redis, React, OpenAI API, Twilio, SendGrid, Shopify, GitHub Actions
+qordata — Principal Software Engineer US-based company / Pakistan
+07/2021 – 09/2022
+Global HCP Engagement — Compliance-as-a-Service platform for pharma and healthcare professional interactions.
+Led engineering delivery for Spring Boot and Angular platform components supporting 1M+ users in regulated US and EU compliance workflows.
+Designed microservice architecture and integrated Okta for unified authentication/authorisation, improving onboarding by ~20%.
+Owned backend delivery, frontend modules, CI/CD improvements, AWS deployments and technical coordination for a 7-member team.
+Tech: Java 8, Spring Boot, REST APIs, Microservices, Feign, PostgreSQL, SQL Server, Liquibase, Angular, Okta, Jenkins, AWS, Docker
+qordata — Senior Java Developer Karachi, Pakistan / Oman onsite
+01/2017 – 06/2021
+EFPIA Consent & Dispute Management — SaaS platform for European pharmaceutical compliance.
+Built and maintained consent, dispute, reporting and data-management modules using Java, JSF, Jersey, Hibernate and SQL databases.
+Automated physician data handling for Fresenius Kabi, reducing manual processing effort by ~90% using multithreading.
+Delivered client-specific enhancements for European pharma compliance workflows, including data imports, validation and reporting features.
+Tech: Java 7/8, JSF, SOA, Multithreading, Hibernate, Jersey, MySQL, PrimeFaces, SQL
+qordata — Associate Consultant Karachi, Pakistan
+09/2014 – 12/2016
+Contributed to Aggregate Spend / Open Payments compliance platforms with backend enhancements, reporting workflows and user-management modules.
+Supported Spotfire Web API integration, SharePoint-related workflows and database-backed enterprise reporting features.
+Tech: Java, Spring, Angular, PostgreSQL, SQL Server, Spotfire, Laravel
+Side Projects
+HanCraft (hancraft.tech) — Part-Time Product Builder Independent
+2025 – Present
+Building small SaaS-style tools and automation prototypes for QR workflows, waiting lists, pharmacy stock tracking and local-business operations.
+Experimenting with agentic AI workflows using Claude AI, Spec Kit, OpenAI API, Google AI Studio (Gemini), Python maintenance and support and RPA-style automation.
+Education
+Master’s in Computer Science — University of Karachi, Pakistan 2013 – 2014
+Bachelor’s in Statistics — University of Karachi, Pakistan 2011 – 2012
+Languages & Interests
+Languages: English (C2) · Urdu (Native) · German (A1, learning)
+Interests: Chess, AI-assisted product building, travel, science and history
