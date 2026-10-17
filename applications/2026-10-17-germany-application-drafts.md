@@ -1,6 +1,8 @@
 # Germany application batch - prepared 17 October 2026
 
 ## Authorization and current state
+Latest status: user approved all four applications and selected the in-app browser. Zalando and both Scalable applications submitted and verified; FUT-URE awaits CV Gmail sign-in. Earlier preparation notes below are historical.
+
 User requested all four listed Germany applications and aims for50 applications over the weekend. Three tailored CVs prepared and registered. No submission in this batch yet. Specific new-recipient/data approval requested in chat; check response before transmitting.
 Chrome extension disconnected during form preparation; browser inventory shows no Chrome. Do not switch browsers or resend previous applications. Reconnect before further browser work.
 
@@ -59,3 +61,24 @@ https://hancraft.tech
 
 ## Weekend target
 17-18 October2026, target50 submissions. Five already submitted Saturday: Adyen, Picnic, Spilberg, WAES, Swisscom (user-confirmed).45 remaining. Earlier Friday applications ImagineArt, ElevenLabs and Agoda are excluded from weekend count. No interview booked.
+
+## Follow-through: approved batch
+- Zalando ZEOS submitted 17 October. Success URL: https://jobs.zalando.com/en/jobs/success. Thank-you/review confirmation verified. Proof: `output/applications/zalando-submitted.jpg`. PDF attached; EUR95000 annual gross requested; visa requirement disclosed. Do not resubmit.
+- Both Scalable CVs uploaded successfully in the in-app browser. Personal details and screening fields filled: Berlin, EUR95000 yearly expectation, Taazaa, two-month negotiable notice, no German work permit, gender declined. Neither submitted.
+- User confirmed no criminal record/pending charges and said HanCraft will continue. Disclose outside employment Yes. Verify actual selected fields before continuing; a browser timeout interrupted the first declaration update.
+- User provided the scanned-documents folder. Reviewed highest degree and qordata/INK experience certificates in their original location. No private document copied into repo. Do not upload until date discrepancy is resolved and specific document-sharing consent is obtained.
+- Certificates and master have different employment dates. User clarification pending. Do not change master or re-export CVs until resolved. Do not resubmit Zalando; record any later date correction separately.
+- In-app Gmail requires sign-in to CV account. User asked to complete login on Google page; no credentials read or requested in chat. FUT-URE email not sent.
+- Preserved in-app tabs:25 Scalable Client screening,27 Scalable Clearing screening,29 Gmail login;26 Zalando receipt. Refresh AX state before actions; indices can change.
+- Current weekend6/50,44 remaining. Cumulative9 submissions; no interviews booked.
+
+
+## Completed Scalable submissions ? 17 October 2026
+
+Both applications submitted with explicit user authorization; success receipts verified and saved as `output/applications/scalable-client-submitted.jpg` and `output/applications/scalable-clearing-submitted.jpg`. Client Technology resolves to requisition 744000144300694; Clearing & Settlement is 744000154735020. Do not resubmit.
+
+The user approved certificate dates: qordata June 2014?October 2022; INK October 2022?June 2024. Master and pending Scalable/FUT-URE copies corrected before regenerated PDFs. Submitted Zalando copy preserved as its actual submission record; earlier copies require correction before reuse. Both PDFs exported to exactly two A4 pages with selectable text; all four regenerated pages visually reviewed. Native print preview remains unverified.
+
+Three original certificates uploaded to each Scalable application with separate explicit approval: highest MCS degree and qordata/INK work certificates. Originals remain outside the repository. No private family/certificate identifiers copied into repo. Criminal declaration No; continued outside employment Yes (HanCraft); German work permit No; Berlin selected; EUR95000 expectation; notice two months negotiable.
+
+Current weekend total: 8/50, 42 remaining; cumulative 11 applications. FUT-URE not sent: CV Gmail login still at password step. No interviews booked.
