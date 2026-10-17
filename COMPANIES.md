@@ -24,6 +24,10 @@ Lead research and archived LinkedIn saves: [LINKEDIN-SAVED.md](LINKEDIN-SAVED.md
 | 2026-10-17 | WAES | Java Software Engineer | [roles/waes.html](roles/waes.html) | Java / Spring backend and cloud delivery | `no-photo tight` | the Netherlands; English-language senior vacancy SmartRecruiters 743999929284233; sponsored relocation advertised; user approved 2026-10-17; submitted 2026-10-17 via SmartRecruiters manual form with CV text in hiring-team message (no PDF); Application submitted receipt verified |
 | 2026-10-17 | Swisscom Rotterdam | Backend Developer | [roles/swisscom.html](roles/swisscom.html) | Cloud backend delivery and production ownership | `no-photo tight` | Rotterdam; visa sponsorship needed; EUR65-70k expected; submitted 2026-10-17 by user; user confirmation recorded, receipt not independently inspected |
 
+| 2026-10-17 | Scalable Capital | Senior Java Backend Engineer | [roles/scalable-capital.html](roles/scalable-capital.html) | Banking / regulated backend and cloud delivery | `no-photo tight` | Both roles approved; CVs uploaded and forms filled; Berlin, EUR95000 requested; awaiting declarations and supporting certificates; neither submitted |
+| 2026-10-17 | Zalando ZEOS | Senior Backend Engineer | [roles/zalando.html](roles/zalando.html) | Banking / regulated backend and cloud delivery | `no-photo anon tight` | Berlin; visa needed; submitted 2026-10-17; thank-you receipt verified; PDF attached; EUR95000 requested |
+| 2026-10-17 | FUT-URE - client undisclosed | Senior Java Engineer | [roles/fut-ure.html](roles/fut-ure.html) | Banking / regulated backend and cloud delivery | `no-photo tight` | Germany; visa needed; email approved to talent@fut-ure.com; awaiting CV Gmail sign-in; not sent |
+
 <!--
 Row template — copy, fill, and paste above (keep newest at the bottom or top consistently):
 | YYYY-MM-DD | <Company> | <.title used> | [roles/<file>.html](roles/<file>.html) | <domain pulled> | <body class or *(default)*> | <city — visa framing> |
