@@ -16,6 +16,8 @@ Before resuming a handoff, reread the current files and diffs. Do not repeat com
 
 ## CV Workflow & Safety
 
+Before picking a job, check `applications/claims/*.json` (when present), the source list's PICKED notes, and this handoff. Use the `pick-job-and-apply` skill's atomic claim helper when available, then mark the source list PICKED before application work. All chats must honor these reservations, including blocked/awaiting-user claims; never take over based on age or a chat ending. Legacy prose claims remain binding. Separate clones/cloud workspaces do not share local claims and must coordinate before applying.
+
 Check the ledger before creating `roles/<company>.html`; reuse existing company entries. Follow the six tailoring levers in `CLAUDE.md`, preserve facts and metrics, and report unsupported qualifications as **Gaps to prep**. Register new versions in both the hub and ledger. Correct facts in the master first.
 
 Never read or search `DO-NOT-READ/`. Never copy private scratch data from `info.txt` into pages or commits.
@@ -33,6 +35,8 @@ Start-Process ./roles/example-company.html
 Match existing two-space indentation and lowercase kebab-case filenames. Preserve print CSS, toolbar behavior, and embedded images. Verify navigation, body-class toggles, and exactly two A4 pages through browser print preview with background graphics enabled. Record checks actually performed; identify any remaining verification.
 
 ## Handoff Record
+
+ACTIVE PICK 2026-10-19: Bending Spoons — Software Engineer (newsletter #6), owned by Codex application chat. Do not pick/apply in another chat. Preparing application; not submitted. Owns roles/bending-spoons.html (when created), applications/2026-10-19-bending-spoons.md and newsletter claim. Shared hub/ledger/tracker edits will be minimal and reread first. N26 #1 unavailable: official vacancy404 and live board has zero Backend results; not submitted. Other jobs remain available.
 
 Newsletter review 2026-10-19: all 26 opportunities and fit assessments saved in `applications/2026-10-19-newsletter-opportunities.md` at user request for cross-chat takeover. Recommended N26 first; Callsign conditional on UAE/full-stack interest; Bending Spoons next; Wolt management stretch, Qonto conditional Go switch. Visa claims unverified; most exact JDs not inspected. Research backlog only, no applications/messages/approvals or count changes (latest cumulative30, target27/52). Check the note before continuing. No active owner.
 

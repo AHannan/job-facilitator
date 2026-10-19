@@ -2,6 +2,8 @@
 
 ## Handoff
 
+**PICKED — Bending Spoons, Software Engineer (#6) — Codex application chat, 2026-10-19. Application preparation in progress. Other chats: do not pick or apply. Owner files: roles/bending-spoons.html (when created), applications/2026-10-19-bending-spoons.md. N26 #1 checked: official vacancy 8171135 returns 404 in Chrome; live board Backend search has zero results. No N26 application submitted.**
+
 User requested assessment of all 26 pasted opportunities, then asked to record them for other chats. This is a research backlog: no applications, messages, CV changes or submission approvals occurred. Counts unchanged: latest recorded cumulative 30; target 27/52. No active owner or browser tabs for this review.
 
 Assessment basis: master `index.html`, 10+ years Java/Spring Boot, fintech, distributed systems and technical leadership. Python maintenance/support only. Java backend remains primary, AI optional. UAE/full-stack, Go switching and management moves are options, not newly accepted user preferences.

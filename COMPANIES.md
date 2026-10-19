@@ -43,6 +43,8 @@ Lead research and archived LinkedIn saves: [LINKEDIN-SAVED.md](LINKEDIN-SAVED.md
 
 | 2026-10-19 | Flix | Senior Software Engineer | [roles/flix.html](roles/flix.html) | High-scale distributed Java backend, ownership and mentoring | `no-photo tight` | Berlin hybrid; Orion8545023002 submitted Oct19, job-success receipt verified; visa support required/unconfirmed. EUR95000 gross annual; Kotlin learning and on-call approved, no professional Kotlin experience claimed |
 
+| 2026-10-19 | Bending Spoons | Software Engineer | [roles/bending-spoons.html](roles/bending-spoons.html) | High-scale product engineering, distributed systems and AI-assisted development | `no-photo tight` | PICKED by Codex application chat; not submitted. Milan/Madrid/Warsaw/London; initial Milan onboarding; Pakistan sponsorship case by case. Requisition 69c3ec6cf2164aed6ede175b |
+
 <!--
 Row template — copy, fill, and paste above (keep newest at the bottom or top consistently):
 | YYYY-MM-DD | <Company> | <.title used> | [roles/<file>.html](roles/<file>.html) | <domain pulled> | <body class or *(default)*> | <city — visa framing> |
