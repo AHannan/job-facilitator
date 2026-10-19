@@ -53,6 +53,10 @@ Lead research and archived LinkedIn saves: [LINKEDIN-SAVED.md](LINKEDIN-SAVED.md
 
 | 2026-10-19 | Celonis | Senior Backend Software Engineer (Java) | [roles/celonis.html](roles/celonis.html) | Distributed Java backend, PostgreSQL, Kubernetes and platform ownership | `no-photo tight` | Submitted7997059003 Oct19; confirmation receipt verified after approved emailed verification. Munich hybrid, visa support/relocation funding unconfirmed. PDF attached, salary Negotiable, work right No, sponsorship/relocation Yes; optional demographics untouched |
 
+| 2026-10-19 | Mollie | Senior Application Engineer | [roles/mollie.html](roles/mollie.html) | Banking / Java distributed services and mentoring | `no-photo tight` | Lisbon; visa sponsorship required, support unconfirmed. Awaiting Mollie/Ashby disclosure approval and salary; PDF2A4 reviewed, no data disclosed |
+
+| 2026-10-19 | Zopa | Senior Java Software Engineer | [roles/zopa.html](roles/zopa.html) | Banking / distributed Java services, Kafka and AWS | `no-photo tight` | London hybrid 2–3 days/week; sponsorship required, support unconfirmed. Preparing; UK preference, salary and Zopa/Lever disclosure approval pending. 8ee00aac-59e0-49a4-afc5-2e8a33a0f665 |
+
 <!--
 Row template — copy, fill, and paste above (keep newest at the bottom or top consistently):
 | YYYY-MM-DD | <Company> | <.title used> | [roles/<file>.html](roles/<file>.html) | <domain pulled> | <body class or *(default)*> | <city — visa framing> |
