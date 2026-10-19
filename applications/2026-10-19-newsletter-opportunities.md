@@ -2,7 +2,25 @@
 
 ## Handoff
 
-**PICKED — Bending Spoons, Software Engineer (#6) — Codex application chat, 2026-10-19. Application preparation in progress. Other chats: do not pick or apply. Owner files: roles/bending-spoons.html (when created), applications/2026-10-19-bending-spoons.md. N26 #1 checked: official vacancy 8171135 returns 404 in Chrome; live board Backend search has zero results. No N26 application submitted.**
+SumUp #17 CURRENT BLOCKED Oct19: actual Chrome returns explicit originating IP/country restriction PK for8773687002. No bypass/data entry/CV/submission. Proof output/applications/sumup-localization-country-blocked.png; error tab closed. Same claim remains reserved. See applications/2026-10-19-sumup.md. Asked whether to broaden to fresh Java backend roles or stay newsletter stretches; pending user response. Counts34,target31/52 unchanged.
+
+PICKED Oct19 SumUp #17 Senior Fullstack Engineer Localization Berlin8773687002. Key `sumup|8773687002`, owner `codex-sumup-20261019-f56c`. Official JD live, review/application preparing. Go/TMS gaps will be disclosed; no professional Go/Python development invented. Owns roles/sumup.html if created and applications/2026-10-19-sumup.md. Do not duplicate. Separate from earlier inaccessible fiscalization role; no country/IP bypass allowed.
+
+Wolt #22 FINAL SUBMITTED Oct19: thank-you/received receipt explicitly verified. Helsinki relocation/visa required; demographic declines/privacy acknowledged. Proof output/applications/wolt-submitted.png. Claim submitted; do not duplicate. Tab closed, no verification pending. Total34,target31/52,21 remaining. Details applications/2026-10-19-wolt.md.
+
+Qonto #4 FINAL SUBMITTED Oct19: Lever thanks receipt verified; proof output/applications/qonto-submitted.png. Java strongest/no professional Go-Ruby disclosed; relocation/visa needed. Claim submitted; do not duplicate. Tab closed, no verification pending. Total33,target30/52,22 remaining. See applications/2026-10-19-qonto.md.
+
+Callsign #20 FINAL SUBMITTED: delayed /apply/?success receipt explicitly verified Oct19, screenshot output/applications/callsign-submitted.png. No second submit by this chat. Closed completed tab; claim submitted. Total32,target29/52,23 remaining. Prior stalled handoffs below superseded; do not duplicate.
+
+Callsign #20 CURRENT AWAITING USER TAKEOVER: disclosures/submission/UK authorization No approved, form complete and PDF uploaded. One Submit click stalled at Submitting due Cloudflare Turnstile300030/reset errors; NO receipt, not counted. Tab1350339879 preserved, proof output/applications/callsign-submission-stalled.png. Do not duplicate/retry blindly. Existing claim remains reserved. See application log.
+
+Callsign #20 updated: UAE/full-stack approved, salary choice delegated; AED30000/month negotiable chosen/current withheld. HTML/PDF ready, verified2A4/selectable and visual review complete. AWAITING USER specific data-sharing approval and UK authorization answer; no upload/submission. Tab1350339879; reservation unchanged. Details applications/2026-10-19-callsign.md.
+
+Callsign #20 current state Oct19: AWAITING USER, same picked owner/key below. Official live Workable BD71CEB924 verified; benefits visa costs/one-month hotel. Form inspected; mandatory current/expected salary and UK authorization question despite Abu Dhabi location. User questions pending UAE/full-stack preference and expected AED/month salary; current salary stays withheld. No upload/submission. Tab1350339879 preserved. Details applications/2026-10-19-callsign.md. Other chats must honor reservation.
+
+PICKED 2026-10-19: Callsign #20 Software Engineer Full Stack, Abu Dhabi. Key `callsign|software-engineer-full-stack|abu-dhabi`; owner `codex-callsign-20261019-b21f`; claim `applications/claims/a3ffb2520531d3fd3f2086b1c701c2dc6883e05e4acfa5080ed1ec0ebb2e6c6b.json`. Official vacancy/eligibility review in progress; UAE/full-stack preference question pending. Do not pick/apply in other chats. Owns applications/2026-10-19-callsign.md and roles/callsign.html if created. No submission.
+
+Bending Spoons #6 SUBMITTED Oct19: receipt verified; do not duplicate. Atomic claim bending-spoons|69c3ec6cf2164aed6ede175b submitted. Proof output/applications/bending-spoons-submitted.png. Madrid Spain selected; both degree GPAs3.8/4 confirmed. Total31, target28/52. No verification pending, completed tabs closed. N26 #1 unavailable (official404, no live backend openings). See applications/2026-10-19-bending-spoons.md. Earlier research statements below describe the original review.
 
 User requested assessment of all 26 pasted opportunities, then asked to record them for other chats. This is a research backlog: no applications, messages, CV changes or submission approvals occurred. Counts unchanged: latest recorded cumulative 30; target 27/52. No active owner or browser tabs for this review.
 

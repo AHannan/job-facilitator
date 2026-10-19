@@ -43,7 +43,13 @@ Lead research and archived LinkedIn saves: [LINKEDIN-SAVED.md](LINKEDIN-SAVED.md
 
 | 2026-10-19 | Flix | Senior Software Engineer | [roles/flix.html](roles/flix.html) | High-scale distributed Java backend, ownership and mentoring | `no-photo tight` | Berlin hybrid; Orion8545023002 submitted Oct19, job-success receipt verified; visa support required/unconfirmed. EUR95000 gross annual; Kotlin learning and on-call approved, no professional Kotlin experience claimed |
 
-| 2026-10-19 | Bending Spoons | Software Engineer | [roles/bending-spoons.html](roles/bending-spoons.html) | High-scale product engineering, distributed systems and AI-assisted development | `no-photo tight` | PICKED by Codex application chat; not submitted. Milan/Madrid/Warsaw/London; initial Milan onboarding; Pakistan sponsorship case by case. Requisition 69c3ec6cf2164aed6ede175b |
+| 2026-10-19 | Bending Spoons | Software Engineer | [roles/bending-spoons.html](roles/bending-spoons.html) | High-scale product engineering, distributed systems and AI-assisted development | `no-photo tight` | Submitted Oct19; Application submitted receipt verified. Madrid Spain selected, initial Milan onboarding; Pakistan sponsorship case by case. PDF attached, both degree GPAs3.8/4 user-confirmed; optional training consent unchecked. Requisition 69c3ec6cf2164aed6ede175b |
+
+| 2026-10-19 | Callsign | Software Engineer (Full Stack) | [roles/callsign.html](roles/callsign.html) | Banking/KYC, secure Java backend and React/Angular delivery | `no-photo tight` | PICKED; Abu Dhabi on-site, visa costs and one-month hotel advertised. BD71CEB924; expected AED30000/month negotiable under user delegation; current salary withheld. Submitted Oct19; delayed Workable success receipt verified; no resubmission by this chat. UK work right No, two-month notice explained. Do not duplicate |
+
+| 2026-10-19 | Qonto | Senior Backend Engineer | [roles/qonto.html](roles/qonto.html) | Banking/KYC, distributed services, Kafka/PostgreSQL and cloud ownership | `no-photo tight` | Submitted Oct19; Lever thanks receipt verified. Berlin hybrid relocation/visa required. Go/Ruby learning approved, no professional experience claimed; Python maintenance/support only. PDF attached, future-job contact unchecked. a2a71652-40f6-4c1a-8ae1-90127e0ce1cf |
+
+| 2026-10-19 | Wolt | Technical Lead / Senior Backend Engineer | [roles/wolt.html](roles/wolt.html) | Cross-functional technical leadership, mentoring, product delivery and high-scale backend | `no-photo tight` | Submitted Oct19 for Engineering Manager Chat Platform8256322 (display3538971); thank-you receipt verified. Helsinki relocation/visa needed. PDF attached, privacy acknowledged, demographic survey declined. No undocumented HR-management claims |
 
 <!--
 Row template — copy, fill, and paste above (keep newest at the bottom or top consistently):
