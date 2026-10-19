@@ -1,2 +1,3 @@
-2026/10/17-14:20:42.998 16fb8 Creating DB D:\code\Personal\job-facilitator\tmp\pdfs\zalando-chrome\Default\Local Storage\leveldb since it was missing.
-2026/10/17-14:20:43.903 16fb8 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\zalando-chrome\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/18-23:15:41.013 17b40 Reusing MANIFEST D:\code\Personal\job-facilitator\tmp\pdfs\zalando-chrome\Default\Local Storage\leveldb/MANIFEST-000001
+2026/10/18-23:15:41.017 17b40 Recovering log #3
+2026/10/18-23:15:41.028 17b40 Reusing old log D:\code\Personal\job-facilitator\tmp\pdfs\zalando-chrome\Default\Local Storage\leveldb/000003.log 

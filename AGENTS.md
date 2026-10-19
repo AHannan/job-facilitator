@@ -34,6 +34,8 @@ Match existing two-space indentation and lowercase kebab-case filenames. Preserv
 
 ## Handoff Record
 
+Newsletter review 2026-10-19: all 26 opportunities and fit assessments saved in `applications/2026-10-19-newsletter-opportunities.md` at user request for cross-chat takeover. Recommended N26 first; Callsign conditional on UAE/full-stack interest; Bending Spoons next; Wolt management stretch, Qonto conditional Go switch. Visa claims unverified; most exact JDs not inspected. Research backlog only, no applications/messages/approvals or count changes (latest cumulative30, target27/52). Check the note before continuing. No active owner.
+
 Update this section when transferring unfinished work; clear stale entries after completion.
 
 - **Owner / task:** None active.
@@ -49,3 +51,23 @@ Java follow-on 2026-10-17: see `applications/2026-10-17-java-follow-on.md`. WAES
 
 
 Germany batch 2026-10-17: user approved all4 and selected in-app browser. Zalando ZEOS submitted; thank-you receipt and screenshot verified. Do not resubmit. Scalable Client and Clearing submitted; both success receipts verified. Do not resubmit. User confirmed no criminal record/pending charges and plans to continue HanCraft (outside employment Yes). User approved certificate dates and sharing three certificates; corrected master and Scalable/FUT-URE copies, regenerated two-page PDFs, uploaded certificates to both Scalable forms. Submitted Zalando copy preserved; correct older copies before reuse. FUT-URE email approved, awaits CV Gmail login in in-app browser. See `applications/2026-10-17-germany-application-drafts.md`. Current weekend8/50, cumulative11. In-app tabs25/27 success receipts,29 Gmail password step,26 Zalando receipt. No active file owner between turns.
+
+
+EU Java batch 2026-10-18: 12 additional confirmed submissions this turn: JetBrains Licensing and Web Development; FUT-URE email; Wypoon open application; GetYourGuide User Platform and Senior Backend; Raisin B2B; Personio Payroll; Scalable Banking, Trading and Broker; EPAM Senior Java. Weekend20/52, cumulative23 (three Friday excluded). See `applications/2026-10-18-eu-blue-card.md` and `jobs.html`. Eight tailored CV PDFs verified two A4 pages/selectable text; all16 pages visually reviewed. Receipts saved in `output/applications/`. Native print-preview and toolbar interaction checks remain unverified. AppGlass CV/form prepared, new emailed human-verification approval needed; Chrome4 tab1350339692 preserved. Gecko DNS failure persists. Dynatrace skipped by user. New employer leads Solaris/Kadmos require specific recipient/data consent and visa eligibility checks. No interviews booked; no active file owner between turns. Do not duplicate confirmed applications; current salary withheld.
+
+
+Resume follow-on Oct18: AppGlass and Zalando Bucharest Java/Kafka2725126 now submitted, receipts verified and tabs closed. Weekend22/52 cumulative25. Solaris/Kadmos CVs and current Zalando CV generated from corrected master,2A4 selectable, all6 pages reviewed, no-photo applied. Older submitted Zalando ZEOS PDF archived. Hourly CLOUD task6ad50db05eb0819093d10cbc03222ae8 active in Asia/Karachi, end dateOct19; prompt says stop application work13:00PKT Oct19. Cloud may lack local file/browser access and must fall back to official-role research, skip blockers and report honestly. See latest application log. No AppGlass verification pending. No active file owner between turns.
+
+
+Oct19 application run: Gecko job5171 submitted after DNS recovered, receipt verified/closed. Target23/52 cumulative26. Solaris/Kadmos recipients and data approved plus Solaris employee-connections No. Both CVs uploaded/forms complete, now pending fresh emailed human-verification approval (batched question sent). Tabs Chrome4 Solaris1350339745, Kadmos1350339748 marked handoff. See applications/2026-10-19-java-applications.md for current state. Amadeus R35377 account/password gate skipped; SumUp Berlin fiscalization blocked by country/IP, no bypass. No new CV generated this run. No active file owner between turns.
+
+Schedule correction Oct19: original date-only expiry completed too early. Replacement task6ad57d2663548190b235cfc30bb8ded3 Active, custom hourly on-hour RRULE UNTIL20261019T080000Z (13:00PKT today), next08:00PKT. Prompt synchronized23/52. See Oct19 log. Pending Solaris/Kadmos fresh verification approval remains required. No other browser tabs need preserving.
+
+
+Solaris/Kadmos verification completion Oct19: user approved both fresh human-verification steps. Initial stale codes rejected, forms rebuilt/new codes accepted. Both /confirmation receipts verified and screenshots saved (solaris-submitted.jpg, kadmos-submitted.jpg); tabs and Gmail closed. No verification pending. Target25/52 cumulative28,27 remaining. Tracker, hub and ledger updated. No active file owner.
+
+
+IDnow completion Oct19: Java4822285101 submitted after approved emailed human-verification; /confirmation receipt verified. Manual CV text, EUR95000 gross annual, visa/work authorization required. Proof output/applications/idnow-submitted.jpg. Total29; target26/52,26 remaining. Application and Gmail tabs closed; no verification pending. Do not duplicate. See Oct19 log. No active file owner.
+
+
+Flix completion Oct19: Orion8545023002 submitted with approved PDF/data/privacy acknowledgement, Kotlin learning willingness and on-call Yes. No professional Kotlin experience claimed. /job-success receipt verified; proof output/applications/flix-submitted.jpg. Total30, target27/52,25 remaining. Completed tab closed; no verification pending. Do not duplicate. See Oct19 log. No active file owner.
