@@ -51,7 +51,7 @@ Lead research and archived LinkedIn saves: [LINKEDIN-SAVED.md](LINKEDIN-SAVED.md
 
 | 2026-10-19 | Wolt | Technical Lead / Senior Backend Engineer | [roles/wolt.html](roles/wolt.html) | Cross-functional technical leadership, mentoring, product delivery and high-scale backend | `no-photo tight` | Submitted Oct19 for Engineering Manager Chat Platform8256322 (display3538971); thank-you receipt verified. Helsinki relocation/visa needed. PDF attached, privacy acknowledged, demographic survey declined. No undocumented HR-management claims |
 
-| 2026-10-19 | Celonis | Senior Backend Software Engineer (Java) | [roles/celonis.html](roles/celonis.html) | Distributed Java backend, PostgreSQL, Kubernetes and platform ownership | `no-photo tight` | PICKED7997059003; Munich hybrid, visa support/relocation funding unconfirmed. PDF prepared; awaiting recipient-specific data/privacy/truthfulness approval. No data uploaded/submitted |
+| 2026-10-19 | Celonis | Senior Backend Software Engineer (Java) | [roles/celonis.html](roles/celonis.html) | Distributed Java backend, PostgreSQL, Kubernetes and platform ownership | `no-photo tight` | Submitted7997059003 Oct19; confirmation receipt verified after approved emailed verification. Munich hybrid, visa support/relocation funding unconfirmed. PDF attached, salary Negotiable, work right No, sponsorship/relocation Yes; optional demographics untouched |
 
 <!--
 Row template — copy, fill, and paste above (keep newest at the bottom or top consistently):
