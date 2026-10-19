@@ -57,6 +57,10 @@ Lead research and archived LinkedIn saves: [LINKEDIN-SAVED.md](LINKEDIN-SAVED.md
 
 | 2026-10-19 | Zopa | Senior Java Software Engineer | [roles/zopa.html](roles/zopa.html) | Banking / distributed Java services, Kafka and AWS | `no-photo tight` | London hybrid 2–3 days/week; sponsorship required, support unconfirmed. Preparing; UK preference, salary and Zopa/Lever disclosure approval pending. 8ee00aac-59e0-49a4-afc5-2e8a33a0f665 |
 
+| 2026-10-19 | ING | Senior Java Engineer | [roles/ing.html](roles/ing.html) | Secure banking Java backend, Kubernetes and CI/CD | `no-photo tight` | Madrid hybrid; REQ-10121137. Visa sponsorship required/unconfirmed. CV prepared; browser connection blocked, no personal data entered or submission |
+
+| 2026-10-19 | INFINNI | Senior Backend Software Engineer (Java) | [roles/infinni.html](roles/infinni.html) | Distributed Java/Spring SaaS services, Kafka and AWS | `no-photo tight` | Tenerife Spain; relocation package advertised, visa sponsorship unconfirmed. Browser blocked by two connection timeouts; no data disclosed/submitted. PDF2A4 reviewed.4964370101 |
+
 <!--
 Row template — copy, fill, and paste above (keep newest at the bottom or top consistently):
 | YYYY-MM-DD | <Company> | <.title used> | [roles/<file>.html](roles/<file>.html) | <domain pulled> | <body class or *(default)*> | <city — visa framing> |
