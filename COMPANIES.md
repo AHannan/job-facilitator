@@ -60,6 +60,7 @@ Lead research and archived LinkedIn saves: [LINKEDIN-SAVED.md](LINKEDIN-SAVED.md
 | 2026-10-19 | ING | Senior Java Engineer | [roles/ing.html](roles/ing.html) | Secure banking Java backend, Kubernetes and CI/CD | `no-photo tight` | Madrid hybrid; REQ-10121137. Visa sponsorship required/unconfirmed. CV prepared; browser connection blocked, no personal data entered or submission |
 
 | 2026-10-19 | INFINNI | Senior Backend Software Engineer (Java) | [roles/infinni.html](roles/infinni.html) | Distributed Java/Spring SaaS services, Kafka and AWS | `no-photo tight` | Tenerife Spain; relocation package advertised, visa sponsorship unconfirmed. Browser blocked by two connection timeouts; no data disclosed/submitted. PDF2A4 reviewed.4964370101 |
+| 2026-12-23 | Satispay (via Welyk) | Senior Software Engineer (Backend) | [roles/satispay.html](roles/satispay.html) | Fintech/payments Java backend, STC Bank merchant portal at 8M+ users | `no-photo tight` | Submitted Dec23 on Welyk; application ID issued, no explicit thank-you page seen. Milan hybrid; relocation support listed, visa sponsorship unconfirmed and asked in cover letter. PDF attached. Welyk job 8634008 |
 
 <!--
 Row template — copy, fill, and paste above (keep newest at the bottom or top consistently):
